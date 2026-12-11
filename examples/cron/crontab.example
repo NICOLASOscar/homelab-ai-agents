@@ -1,0 +1,9 @@
+# Heures en heure locale du serveur.
+# Veille : toutes les heures, avec verrou pour éviter les chevauchements
+0 * * * * cd $HOME/veille && flock -w 300 .lock venv/bin/python veille.py >> veille.log 2>&1
+
+# Sauvegarde nocturne, décalée des autres jobs
+30 3 * * * $HOME/.local/bin/backup.sh >> $HOME/backups/backup.log 2>&1
+
+# Copie hors serveur
+15 4 * * * $HOME/.local/bin/backup-offsite.sh >> $HOME/backups/offsite.log 2>&1

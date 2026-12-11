@@ -1,0 +1,16 @@
+# ~/.config/systemd/user/my-bot.service
+# Activer : systemctl --user daemon-reload && systemctl --user enable --now my-bot
+# Persister sans session ouverte : loginctl enable-linger $USER
+[Unit]
+Description=Mon bot
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/my-bot
+EnvironmentFile=%h/my-bot/.env
+ExecStart=%h/my-bot/venv/bin/python bot.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

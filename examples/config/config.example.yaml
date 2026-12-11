@@ -1,0 +1,24 @@
+# Extrait illustratif, valeurs fictives
+timezone: Europe/Paris
+
+model:
+  default: <modele-principal>
+
+fallback_providers:
+  - <modele-gratuit-1>
+  - <modele-gratuit-2>
+
+compression:
+  threshold: 64000          # compresser tôt
+  model: <modele-gratuit>   # le résumé n'a pas besoin du modèle cher
+
+delegation:
+  model: <modele-gratuit>   # sous-agents sur du gratuit
+
+session_reset:
+  idle_compact_seconds: 1800
+  reset_after_hours: 4
+
+# Outils réduits par plateforme : moins de schémas = moins de tokens
+platform_toolsets:
+  discord: [terminal, files, web]

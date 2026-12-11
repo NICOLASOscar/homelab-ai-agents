@@ -48,7 +48,15 @@ flowchart LR
 | [`docs/automation.md`](docs/automation.md) | Crons, jobs sans LLM, idempotence, verrous |
 | [`docs/security.md`](docs/security.md) | Ce que je garde privé, secrets, réseau, garde-fous |
 | [`docs/lessons-learned.md`](docs/lessons-learned.md) | Ce qui a cassé et ce que j'en ai tiré |
+| [`docs/use-case-school.md`](docs/use-case-school.md) | Cas d'usage : supports, planning, devoirs et plan de révisions automatisés |
+| [`docs/dev-workflow.md`](docs/dev-workflow.md) | Ma stack de dev : agents de code, worktrees, vérification, revue, déploiement |
 | [`examples/`](examples) | Exemples génériques : unit systemd, cron, script no-agent, skill, config |
+
+## Ce que j'en fais au quotidien
+
+- **Études** : supports de cours et planning synchronisés, devoirs suivis, question de fin de journée et plan de révisions espacées. [Détails](docs/use-case-school.md)
+- **Développement** : je pilote des agents de code, avec tests, revue et déploiement par `git push`. [Détails](docs/dev-workflow.md)
+- **Veille et bots** : veille IA automatisée, bots communautaires, rappels par sujet.
 
 ## Principes
 
